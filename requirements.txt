@@ -1,0 +1,3 @@
+pillow==13.0.0
+pytz==2026.6
+randominfo @ file:///D:/PyCharm%20Projects/Hillel%20IT/randominfo-homework16
